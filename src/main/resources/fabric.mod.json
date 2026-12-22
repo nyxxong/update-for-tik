@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"elitok","version":"${version}","name":"EliTok","description":"TikTok in Minecraft","environment":"client",
+"entrypoints":{"client":["de.elitok.EliTok"]},
+"depends":{"fabricloader":">=0.18.0","minecraft":"1.21.11","java":">=21","fabric-api":"*"}}
